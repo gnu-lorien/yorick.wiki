@@ -2,6 +2,15 @@ Welcome to the twistedvines wiki!
 
 Twisted Vines is predominantly a single-page javascript application. The front-end uses [lodash], [RequireJS], [JQuery Mobile], and [BackboneJS]. The back-end is handled by [Parse].
 
+The most important documents to start with are the following:
+ - [BackboneJS Getting Started]. The version of [Parse] that I'm using is closely derived from [BackboneJS] and the entire application is organized around [Backbone's style of routing].
+ - [JQuery Mobile Pages] describe the structure of the UI for the application.
+ - [Parse Javascript Guide] describes the object and database structure
+
+[Parse Javascript Guide]: <https://parse.com/docs/js/guide>
+[JQuery Mobile Pages]: <http://demos.jquerymobile.com/1.4.5/pages/>
+[BackboneJS Getting Started]: <http://backbonejs.org/#Getting-started>
+[Backbone's style of routing]: <http://backbonejs.org/#Routing>
 [RequireJS]: <http://requirejs.org/>
 [JQuery Mobile]: <http://requirejs.org/>
 [BackboneJS]: <http://backbonejs.org/>
