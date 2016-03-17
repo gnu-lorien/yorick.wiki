@@ -11,6 +11,8 @@ The second is for similar reasons, but also because these elements are the most 
 
 ## I was a little confused by the ability to add a "Specialize Name" under skills vs the option on the main screen for "Lore specializations" for example. Are they the same or different?
 
+Different.
+
 Specialize Name is used for individual entries that have extra names associated with them where the value of that specialization takes the dot value. For example, when you specialize performance, you purchase the trait multiple times for each type of Performance to reflect each individual skill.
 
 In contrast, Lores are a global rating with individual specializations that give you availability. Therefor they have a list of names associated with one dot rating.
