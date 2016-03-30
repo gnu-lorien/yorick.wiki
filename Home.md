@@ -1,6 +1,6 @@
-Welcome to the twistedvines wiki!
+Welcome to the yorick wiki!
 
-Twisted Vines is predominantly a single-page javascript application. The front-end uses [lodash], [RequireJS], [JQuery Mobile], and [BackboneJS]. The back-end is handled by [Parse].
+Yorick is predominantly a single-page javascript application. The front-end uses [lodash], [RequireJS], [JQuery Mobile], and [BackboneJS]. The back-end is handled by [Parse].
 
 [Parse Javascript Guide]: <https://parse.com/docs/js/guide>
 [JQuery Mobile Pages]: <http://demos.jquerymobile.com/1.4.5/pages/>
