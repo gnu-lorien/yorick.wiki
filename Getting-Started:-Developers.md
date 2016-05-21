@@ -13,6 +13,73 @@ The most important documents to start with are the following:
 [lodash]: <http://backbonejs.org/>
 [Parse]: <https://www.parse.com/>
 
+# Quickstart with Nitrous.io
+Nitrous.io is a great remote workstation that I tend to use when I need to make changes to code like this on the fly.
+
+Start up a workstation with the node.js configuration. Copy the following text into a file name init.bash. Type `bash init.bash` into the provided terminal. When it's done you will have the dashboard running on port 4000 and the website running on 8000. You can use the preview buttons to get at them.
+
+    #!/bin/bash
+    set -x
+    set -e
+    
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
+    echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list
+    sudo apt-get update
+    sudo apt-get install -y mongodb-org
+    sudo service mongod restart
+    
+    export NVM_DIR="/usr/local/opt/nvm"
+    [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh" # This loads nvm
+    
+    nvm install v4.4.0
+    npm install -g parse-server parse-dashboard pm2
+    
+    cat > process.yaml << EOF
+    apps:
+      - script: parse-server
+        args: '--appId APPLICATION_ID --masterKey MASTER_KEY --databaseURI "mongodb://127.0.0.1:27017/parse" --mountPath "/parse/1" --cloud /home/nitrous/code/yorick/cloud/main.js --publicServerURL "http://${HOSTNAME}:1337/parse/1" --serverURL "http://127.0.0.1:1337/parse/1"'
+        watch: true
+      - script: parse-dashboard
+        args: '--config /home/nitrous/parse-dashboard-config.json --host 0.0.0.0 --port 4000 --allowInsecureHTTP=1'
+      - script: /home/nitrous/code/yorick/server.js
+        watch: true
+        env:
+          DEBUG: express:*
+          PUBLIC_BASE: /home/nitrous/code/yorick/public
+    EOF
+    
+    cat > parse-dashboard-config.json << EOF
+    {
+      "apps": [
+        {
+          "serverURL": "http://${HOSTNAME}:1337/parse/1",
+          "appId": "APPLICATION_ID",
+          "masterKey": "MASTER_KEY",
+          "appName": "yorick"
+        }
+      ],
+      "users": [
+        {
+          "user": "tmp",
+          "pass": "tmp"
+        }
+      ]
+    }
+    EOF
+    
+    pushd code
+    [ ! -d yorick ] && git clone https://github.com/gnu-lorien/yorick.git
+    pushd yorick
+    git fetch
+    git checkout migrate_to_parse_server
+    git pull origin
+    npm install
+    find ./public -type f -exec sed -i s/localhost:1337/${HOSTNAME}:1337/g {} \;
+    popd
+    popd
+    
+    pm2 start process.yaml
+
 # Using Parse-Server to Host Locally
 
 I've been working lately to update Yorick to run under the latest [Parse Server] on your local box. Here's an outline of how to do that. This is roughly broken down into a few components:
