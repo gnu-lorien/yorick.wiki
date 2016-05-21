@@ -13,11 +13,11 @@ The most important documents to start with are the following:
 [lodash]: <http://backbonejs.org/>
 [Parse]: <https://www.parse.com/>
 
-# Without a Sanbox
+# Without a Sandbox
 
 To get started working on the appearance of the application, download from github and set up a workspace that serves the [public] directory as html. The default javascript key is usable by anybody, so you'll be able to connect to the primary Parse backend from your local. Try your best not to break things. Most UI work can be done with this setup alone.
 
-[public]: <https://github.com/gnu-lorien/twistedvines/tree/master/public>
+[public]: <https://github.com/gnu-lorien/yorick/tree/master/public>
 
 # With a Sandbox
 
@@ -25,12 +25,12 @@ If you want a private sandbox to be able to make more alterations to the databas
 
 # Overview of Important Files
 ## [mobileRouter.js]
-[mobileRouter.js]: <https://github.com/gnu-lorien/twistedvines/blob/master/public/scripts/app/routers/mobileRouter.js>
+[mobileRouter.js]: <https://github.com/gnu-lorien/yorick/blob/master/public/scripts/app/routers/mobileRouter.js>
 
 Handles the routing from the url-bar to the javascript code. Whenever you click on a button you're directed to the next page by updating the url. This file contains all of that routing url strings to javascript functions.
 
 ## [index.html]
-[index.html]: <https://github.com/gnu-lorien/twistedvines/blob/master/public/index.html>
-[javascript views]: <https://github.com/gnu-lorien/twistedvines/tree/master/public/scripts/app/views>
+[index.html]: <https://github.com/gnu-lorien/yorick/blob/master/public/index.html>
+[javascript views]: <https://github.com/gnu-lorien/yorick/tree/master/public/scripts/app/views>
 
 This is a single page application so the templates for each page of the application are in here. The top-level `div` tags are the core pages loaded using [JQuery Mobile]'s style. The top-level `script` tags are read in by the [javascript views] and used as templates.
