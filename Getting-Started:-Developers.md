@@ -13,11 +13,52 @@ The most important documents to start with are the following:
 [lodash]: <http://backbonejs.org/>
 [Parse]: <https://www.parse.com/>
 
-# Without a Sandbox
+# Using Parse-Server to Host Locally
 
-To get started working on the appearance of the application, download from github and set up a workspace that serves the [public] directory as html. The default javascript key is usable by anybody, so you'll be able to connect to the primary Parse backend from your local. Try your best not to break things. Most UI work can be done with this setup alone.
+I've been working lately to update Yorick to run under the latest [Parse Server] on your local box. Here's an outline of how to do that. This is roughly broken down into a few components:
+
+* Database
+* Parse API server
+* Dashboard
+* Yorick front-end
+
+## Database: MongoDB
+
+You need a local MongoDB installed in order to store the database back end. At the time of this writing the latest version was in the 3.2 series and worked fine. Most of the settings are entirely up to you except for failIndexKeyTooLong. You need to either add `--failIndexKeyTooLong=false` to the command line you use when starting mongod, or the following to the conf file:
+
+    setParameter:
+      failIndexKeyTooLong: false
+
+
+## Parse Server
+
+This is easiest using npm.
+
+    npm install -g parse-server
+
+I then started it with the following parameters:
+
+    parse-server --appId SOME_ID --masterKey SOME_TEXT --databaseURI "mongodb://localhost:27017/parse" --mountPath "/parse/1" --cloud "/path/to/yorick/cloud/main.js"
+
+
+## Parse Dashboard
+To test that the API installed correctly, I used the parse dashboard project
+
+    npm install -g parse-dashboard
+    parse-dashboard --appId SOME_ID --masterKey SOME_TEXT --serverURL "http://localhost:1337/parse/1" --appName yorick
+
+## Yorick Front End
+
+Clone the latest Yorick and switch to the [migrate to parse server] branch. This has updated Cloud Code that works on your local host. Then from that base directory run:
+
+    npm install
+    node server.js
+
+You should now have a locally hosted copy of the application.
 
 [public]: <https://github.com/gnu-lorien/yorick/tree/master/public>
+[migrate to parse server]: <https://github.com/gnu-lorien/yorick/tree/migrate_to_parse_server>
+[MongoDB]: <https://www.mongodb.com/>
 
 # With a Sandbox
 
