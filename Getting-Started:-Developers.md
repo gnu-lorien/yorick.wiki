@@ -16,7 +16,7 @@ The most important documents to start with are the following:
 # Quickstart with Nitrous.io
 Nitrous.io is a great remote workstation that I tend to use when I need to make changes to code like this on the fly.
 
-Start up a workstation with the node.js configuration. Copy the following text into a file name init.bash. Type `bash init.bash` into the provided terminal. When it's done you will have the dashboard running on port 4000 and the website running on 8080. You can use the preview buttons to get at them.
+Start up a workstation with the node.js configuration. Copy the following text into a file name init.bash. Type `bash init.bash` into the provided terminal. When it's done you will have the dashboard running on port 4000 and the website running on 8080. The default dashboard username and password is tmp. You can use the preview buttons to get at them.
 
     #!/bin/bash
     set -x
