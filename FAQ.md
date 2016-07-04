@@ -17,6 +17,10 @@ Specialize Name is used for individual entries that have extra names associated 
 
 In contrast, Lores are a global rating with individual specializations that give you availability. Therefor they have a list of names associated with one dot rating.
 
+## I'm playing a Pander. Why is that clan not listed?
+
+BNS is divided between base mechanics and setting. Pander is technically a social distinction in the Sabbat setting. Pick Caitiff as your clan and just punch (in-character) anybody that calls you by the wrong name.
+
 # Storytellers
 ## How do I create my Troupe?
 Currently an administrator has to do it for you. Contact the admins with your troupe information and they'll try to get things set up for you.
