@@ -33,7 +33,11 @@ This will refund you the cost of the Merit and show a pointer on Auspicious to w
 
 When you're done with character creation, go to the Merits section of your sheet. Click on Vestiges of Greatness, then change the Specialize Name to match the name of the Discipline you've picked as your new in-clan discipline. Save your changes and go back to the main page.
 
-Select "Extra in-clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly going forward.
+Select "Extra in clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly going forward.
+
+## Caitiff and variable in-clan disciplines?
+
+Caitiff have no default in-clan disciplines, so you have to select them. At the main page for your character, click on "Extra in clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly going forward.
 
 # Storytellers
 ## How do I create my Troupe?
