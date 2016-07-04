@@ -39,6 +39,14 @@ Select "Extra in clan disciplines." Add all of the disciplines for your characte
 
 Caitiff have no default in-clan disciplines, so you have to select them. At the main page for your character, click on "Extra in clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly going forward.
 
+## Paths of Enlightenment
+
+Go ahead and purchase the Merit for them while still doing character creation, but you'll have to do modifications afterwards no matter what.
+
+Go to the main page and select Merits. Find the Merit for your Path of Enlightenment, and change the value to match whatever your setting document says the value should actually be.
+
+Go to the main page and select Paths of Enlightenment/Humanity. Click on Humanity and Remove it. Add a new Path that matches what you want. Set your Path to the starting value (usually 4), and set the free value to match. Save your changes.
+
 # Storytellers
 ## How do I create my Troupe?
 Currently an administrator has to do it for you. Contact the admins with your troupe information and they'll try to get things set up for you.
