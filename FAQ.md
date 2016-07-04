@@ -21,6 +21,15 @@ In contrast, Lores are a global rating with individual specializations that give
 
 BNS is divided between base mechanics and setting. Pander is technically a social distinction in the Sabbat setting. Pick Caitiff as your clan and just punch (in-character) anybody that calls you by the wrong name.
 
+## Auspicious Merit
+
+It may seem counter-intuitive, but in order to take this merit properly your character must be temporarily out of compliance. Despite what it implies, you can trick the character creation mode into letting you take essentially whatever amount of merit points you want. It's up to you and your storyteller to resolve this correctly by the rules of your setting.
+
+Take Auspicious as the Merit during character creation. As your last merit, take whichever merit it is that you're using Auspicious to pay for. When you're done with character creation, go to the Merits section of your sheet. Click on Auspicious, then change the Specialize Name to match the name of the Merit that you purchased. Save your changes. Then click on the Merit that you reduced the cost of. Set the free value to match the value of the Merit. Save your changes.
+
+This will refund you the cost of the Merit and show a pointer on Auspicious to what you bought.
+
+
 # Storytellers
 ## How do I create my Troupe?
 Currently an administrator has to do it for you. Contact the admins with your troupe information and they'll try to get things set up for you.
