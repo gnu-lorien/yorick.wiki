@@ -47,6 +47,12 @@ Go to the main page and select Merits. Find the Merit for your Path of Enlighten
 
 Go to the main page and select Paths of Enlightenment/Humanity. Click on Humanity and Remove it. Add a new Path that matches what you want. Set your Path to the starting value (usually 4), and set the free value to match. Save your changes.
 
+## Magical Expertise Merits (Thaumaturgical Expertise and Necromantic Expertise)
+
+In order to take a merit with the same name multiple times you have to specialize it. I suggest adding the merits individually, then setting a specialize name, then adding another.
+
+In settings where these merits only cost 1 xp, your storytellers may also allow you to simply take them once and then increase the value for each path you're going to add. For the purpose of cost calculations this is identical.
+
 # Storytellers
 ## How do I create my Troupe?
 Currently an administrator has to do it for you. Contact the admins with your troupe information and they'll try to get things set up for you.
