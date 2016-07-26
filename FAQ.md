@@ -57,4 +57,8 @@ In settings where these merits only cost 1 xp, your storytellers may also allow 
 ## How do I create my Troupe?
 Currently an administrator has to do it for you. Contact the admins with your troupe information and they'll try to get things set up for you.
 
+## Should my ST account need to be separate from my player account?
+
+Nope. Just make one account that matches to your name, not to any particular role in a troupe. Some people have multiple roles and different troupes and you use the same account for all of those.
+
 # Administrators
