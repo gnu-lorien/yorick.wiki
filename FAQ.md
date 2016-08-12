@@ -10,6 +10,7 @@
 * [Storytellers](#storytellers)
     * [How do I create my Troupe?](#how-do-i-create-my-troupe)
     * [Should my ST account need to be separate from my player account?](#should-my-st-account-need-to-be-separate-from-my-player-account)
+    * [How do I make named NPCs?](#how-do-i-make-named-npcs)
 * [Administrators](#administrators)
 
 # Players
@@ -74,5 +75,9 @@ Currently an administrator has to do it for you. Contact the admins with your tr
 ## Should my ST account need to be separate from my player account?
 
 Nope. Just make one account that matches to your name, not to any particular role in a troupe. Some people have multiple roles and different troupes and you use the same account for all of those.
+
+## How do I make named NPCs?
+
+You make NPCs the same way as normal characters except that you set their Antecedence to NPC rather than Primary or Secondary. Make sure to have them join the chronicle so your other STs can see them.
 
 # Administrators
