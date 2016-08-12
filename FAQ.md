@@ -1,16 +1,17 @@
 * [Players](#players)
-    * [Can you add more validation and rules from the book?](#players-can-you-add-more-validation-and-rules-from-the-book)
-    * [I was a little confused by the ability to add a "Specialize Name" under skills vs the option on the main screen for "Lore specializations" for example. Are they the same or different?](#players-i-was-a-little-confused-by-the-ability-to-add-a-specialize-name-under-skills-vs-the-option-on-the-main-screen-for-lore-specializations-for-example-are-they-the-same-or-different)
-    * [I'm playing a Pander. Why is that clan not listed?](#players-i-m-playing-a-pander-why-is-that-clan-not-listed)
-    * [Auspicious Merit](#players-auspicious-merit)
-    * [Vestiges of Greatness](#players-vestiges-of-greatness)
-    * [Caitiff and variable in-clan disciplines?](#players-caitiff-and-variable-in-clan-disciplines)
-    * [Paths of Enlightenment](#players-paths-of-enlightenment)
-    * [Magical Expertise Merits (Thaumaturgical Expertise and Necromantic Expertise)](#players-magical-expertise-merits-thaumaturgical-expertise-and-necromantic-expertise)
+    * [Can you add more validation and rules from the book?](#can-you-add-more-validation-and-rules-from-the-book)
+    * [I was a little confused by the ability to add a "Specialize Name" under skills vs the option on the main screen for "Lore specializations" for example. Are they the same or different?](#i-was-a-little-confused-by-the-ability-to-add-a-specialize-name-under-skills-vs-the-option-on-the-main-screen-for-lore-specializations-for-example-are-they-the-same-or-different)
+    * [I'm playing a Pander. Why is that clan not listed?](#i-m-playing-a-pander-why-is-that-clan-not-listed)
+    * [Auspicious Merit](#auspicious-merit)
+    * [Vestiges of Greatness](#vestiges-of-greatness)
+    * [Caitiff and variable in-clan disciplines?](#caitiff-and-variable-in-clan-disciplines)
+    * [Paths of Enlightenment](#paths-of-enlightenment)
+    * [Magical Expertise Merits (Thaumaturgical Expertise and Necromantic Expertise)](#magical-expertise-merits-thaumaturgical-expertise-and-necromantic-expertise)
 * [Storytellers](#storytellers)
-    * [How do I create my Troupe?](#storytellers-how-do-i-create-my-troupe)
-    * [Should my ST account need to be separate from my player account?](#storytellers-should-my-st-account-need-to-be-separate-from-my-player-account)
+    * [How do I create my Troupe?](#how-do-i-create-my-troupe)
+    * [Should my ST account need to be separate from my player account?](#should-my-st-account-need-to-be-separate-from-my-player-account)
 * [Administrators](#administrators)
+
 # Players
 ## Can you add more validation and rules from the book?
 There are a series of feature requests that I've been labelling "Rules Enforcement." Most of these I'm avoiding implementing because we don't have any sort of license from the copyright holders. I want to avoid as many mechanics as I can while still making the tool useful. In particular, I am avoiding these two things:
