@@ -21,6 +21,15 @@ Start up a workstation with the node.js configuration. Run the following command
     git clone https://github.com/gnu-lorien/yorick.git ~/code/yorick
     bash ~/code/yorick/dotfiles/initialize_nitrous.bash
 
+# Quickstart with Cloud9
+I've started using Cloud9 so there's also a quick start script for this.
+
+Start up a workstation with the node.js configuration. Clone the yorick address from github https://github.com/gnu-lorien/yorick.git ~/code/yorick. Once it starts up, run the following command in the terminal:
+
+    bash ~/workspace/dotfiles/initialize_nitrous.bash
+
+You'll get the webapp running on the default port and connecting to a mongodb also hosted on C9.
+
 # Using Parse-Server to Host Locally
 
 I've been working lately to update Yorick to run under the latest [Parse Server] on your local box. Here's an outline of how to do that. This is roughly broken down into a few components:
