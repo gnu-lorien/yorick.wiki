@@ -7,6 +7,7 @@
     * [Caitiff and variable in-clan disciplines?](#caitiff-and-variable-in-clan-disciplines)
     * [Paths of Enlightenment](#paths-of-enlightenment)
     * [Magical Expertise Merits (Thaumaturgical Expertise and Necromantic Expertise)](#magical-expertise-merits-thaumaturgical-expertise-and-necromantic-expertise)
+    * [I'm having trouble getting Yorick to load, what do I do?](#i-m-having-trouble-getting-Yorick-to-load-what-do-I-do)
 * [Storytellers](#storytellers)
     * [How do I create my Troupe?](#how-do-i-create-my-troupe)
     * [Should my ST account need to be separate from my player account?](#should-my-st-account-need-to-be-separate-from-my-player-account)
@@ -67,6 +68,11 @@ Go to the main page and select Paths of Enlightenment/Humanity. Click on Humanit
 In order to take a merit with the same name multiple times you have to specialize it. I suggest adding the merits individually, then setting a specialize name, then adding another.
 
 In settings where these merits only cost 1 xp, your storytellers may also allow you to simply take them once and then increase the value for each path you're going to add. For the purpose of cost calculations this is identical.
+
+
+## I'm having trouble getting Yorick to load, what do I do?  
+
+Start by erasing your browser history & cookies. This should force a logout so you can log back in. If this doesn't work it may be because you are running a third party app such as Ublock or Adblocker. These apps can block Yorick from loading properly. Just turn them off & Yorick should work fine. depending on the app you are running you may be able to "white list" Yorick; this should solve the problem permanently.  
 
 # Storytellers
 ## How do I create my Troupe?
