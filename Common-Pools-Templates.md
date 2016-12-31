@@ -1,5 +1,6 @@
 # Werewolf Forms
 
+```text
 <% var physical = _.find(character.get("attributes"), "attributes.name", "Physical"); %>
 <% physical = physical ? physical.get("value") : 0 %>
 <% var dodge = _.find(character.get("skills"), "attributes.name", "Dodge"); %>
@@ -62,3 +63,4 @@
     <td></td>
   </tr>
 </table>
+```
