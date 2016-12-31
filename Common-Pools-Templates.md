@@ -64,3 +64,36 @@
   </tr>
 </table>
 ```
+
+# Vampire Common Pools
+```
+<% var physical = _.find(character.get("attributes"), "attributes.name", "Physical"); %>
+<% physical = physical ? physical.get("value") : 0 %>
+<% var dodge = _.find(character.get("skills"), "attributes.name", "Dodge"); %>
+<% dodge = dodge ? dodge.get("value") : 0 %>
+<% var brawl = _.find(character.get("skills"), "attributes.name", "Brawl"); %>
+<% brawl = brawl ? brawl.get("value") : 0 %>
+<% var melee = _.find(character.get("skills"), "attributes.name", "Melee"); %>
+<% melee = melee ? melee.get("value") : 0 %>
+<% var dp = _.parseInt(physical) + _.parseInt(dodge) %>
+<% var bp = _.parseInt(physical) + _.parseInt(brawl) %>
+<% var mp = _.parseInt(physical) + _.parseInt(melee) %>
+
+<% var firearms = _.find(character.get("skills"), "attributes.name", "Firearms"); %>
+<% firearms = firearms ? firearms.get("value") : 0 %>
+<% var fp = _.parseInt(physical) + _.parseInt(firearms) %>
+<% var wits_focus = _.find(character.get("focus_mentals"), "attributes.name", "Wits"); %>
+<% if (wits_focus) { %>
+<%   var mental = _.find(character.get("attributes"), "attributes.name", "Mental"); %>
+<%   mental = mental ? mental.get("value") : 0; %>
+<%   var mental_fp = _.parseInt(mental) + _.parseInt(firearms); %>
+<%   if (mental_fp > fp) { %>
+<%     fp = mental_fp; %>
+<%   } %>
+<% } %>
+
+Brawl: <%= bp %><br/>
+Melee: <%= mp %><br/>
+Dodge: <%= dp %><br/>
+Firearms: <%= fp %>
+```
