@@ -106,7 +106,7 @@
 Brawl: <%= bp %><br/>
 Melee: <%= mp %><br/>
 Dodge: <%= dp %><br/>
-Firearms: <%= fp %>
+Firearms: <%= fp %><br/>
 Presence: <%= social + leadership %><br/>
 Dominate: <%= mental + intimidation %><br/>
 Auspex: <%= mental + investigation %><br/>
