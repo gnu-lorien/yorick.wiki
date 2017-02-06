@@ -37,7 +37,11 @@ In contrast, Lores are a global rating with individual specializations that give
 
 ## My XP totals don't match the ones I calculated on a piece of paper. What gives?
 
-If you go to the character's log (not the experience history) it'll show exactly what the server thought it was doing at each step. Most of the time when people think that their total is off it's because they hadn't set their gen correctly when they started buying stuff, or the difference between the way Yorick represents flaws (negative points) and the way people tend to do it on sheets (additional XP). Yorick represents Flaws this way so as to not confuse the XP starting and acquired per month totals.
+If you go to the character's log (not the experience history) it'll show exactly what the server thought it was doing at each step. Most of the time when people think that their total is off it's because of one of these reasons:
+
+* They hadn't set their gen correctly when they started buying stuff
+* The difference between the way Yorick represents flaws (negative points) and the way people tend to do it on sheets (additional XP). Yorick represents Flaws this way so as to not confuse the XP starting and acquired per month totals.
+* Removing Merits refunds the points by default, rather than paying the double XP cost as people expect. This is because the server stores the value of the sheet, not the accumulated total over time.
 
 ## I'm playing a Pander. Why is that clan not listed?
 
