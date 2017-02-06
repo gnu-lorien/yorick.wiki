@@ -1,6 +1,7 @@
 * [Players](#players)
     * [Can you add more validation and rules from the book?](#can-you-add-more-validation-and-rules-from-the-book)
     * [I was a little confused by the ability to add a "Specialize Name" under skills vs the option on the main screen for "Lore specializations" for example. Are they the same or different?](#i-was-a-little-confused-by-the-ability-to-add-a-specialize-name-under-skills-vs-the-option-on-the-main-screen-for-lore-specializations-for-example-are-they-the-same-or-different)
+    * [My XP totals don't match the ones I calculated on a piece of paper. What gives?](#my-xp-totals-dont-match-the-ones-i-calculated-on-a-piece-of-paper-what-gives)
     * [I'm playing a Pander. Why is that clan not listed?](#i-m-playing-a-pander-why-is-that-clan-not-listed)
     * [Auspicious Merit](#auspicious-merit)
     * [Vestiges of Greatness](#vestiges-of-greatness)
