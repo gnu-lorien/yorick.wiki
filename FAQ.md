@@ -33,6 +33,11 @@ Specialize Name is used for individual entries that have extra names associated 
 
 In contrast, Lores are a global rating with individual specializations that give you availability. Therefor they have a list of names associated with one dot rating.
 
+
+## My XP totals don't match the ones I calculated on a piece of paper. What gives?
+
+If you go to the character's log (not the experience history) it'll show exactly what the server thought it was doing at each step. Most of the time when people think that their total is off it's because they hadn't set their gen correctly when they started buying stuff, or the difference between the way Yorick represents flaws (negative points) and the way people tend to do it on sheets (additional XP). Yorick represents Flaws this way so as to not confuse the XP starting and acquired per month totals.
+
 ## I'm playing a Pander. Why is that clan not listed?
 
 BNS is divided between base mechanics and setting. Pander is technically a social distinction in the Sabbat setting. Pick Caitiff as your clan and just punch (in-character) anybody that calls you by the wrong name.
