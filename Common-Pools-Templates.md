@@ -805,6 +805,186 @@
 </table>
 ```
 
+# Basic Renown and Staredown Mechanics
+```
+<style>
+table,th,td {border: 1px solid black;border-collapse: collapse;font-size: 75%;}
+</style>
+<table style="width:100%">
+<tr>
+<th>Glory</th>
+<th>Honor</th> 
+<th>Wisdom</th>
+<th>Staredown Challenge</th>
+</tr>
+<tr>
+<td><b>Commanding Presence:</b> you can spend a trait of Glory
+Renown to assume an air of command. For the next five
+minutes, any Garou with fewer dots of Rank than you
+who desires to contradict your orders must spend a trait
+of Glory, spend a point of Willpower, or challenge you
+through an accepted means</td>
+<td><b>Sterling Reputation:</b> Spend a trait of Honor. For the next five minutes, Garou, Fera,
+and kinfolk cannot challenge your statements as false
+or dishonorable, unless they spend a trait of Honor
+Renown or a point of Willpower to do so.</td>
+<td><b>Auspicial Purview:</b> Should a situation arise 
+that pertains to your auspice spend a trait of Wisdom.
+For the next five minutes,
+anyone not of your auspice who wishes to interfere
+without your explicit instructions must either spend a
+trait of Wisdom Renown or spend a point of Willpower
+to do so. If she is unwilling to or cannot spend either, she
+must immediately follow your instructions or withdraw
+from the situation.</td>
+<td rowspan="3">
+<p><b>1.</b> To initiate a Staredown, lock eyes with your opponent.
+You must have her Gaze and Focus to do so. If your opponent declines they lose the challenge.</p>
+<p><b>2.</b> Form your Staredown Pool</p>
+<ul><li>Physical+Animal Ken+Rank</li><li>Social+Leadership+Rank</li><li>Mental+Intimidation+Rank</li></ul>
+<p><b>3.</b> Throw challenge using your chosen pool.</p>
+<p><b>4.</b> Loser cannot challenge, attack, or aggress against the winner for the next 10 minutes. A Garou who fails to acknowledge a loss during a
+Staredown is assigned the moniker Dishonorable.</p></td>
+</tr>
+<tr>
+<td><b>Back Off:</b> Spend a trait of Glory and softly
+growl. Any who wish to remain within one
+step of you must either spend a point of Willpower or
+immediately attack you. This lasts for five minutes.</td>
+<td><b>Honored Introduction:</b> Spend a trait of Honor 
+and announce your name, rank, and auspice.
+A Garou or Fera must introduce themselves, 
+stating plainly her name, rank, and 
+auspice or spend a point of Willpower if
+they wish to discourteously refuse.</td>
+<td><b>For the Greater Good:</b> Spend a trait of Wisdom and 
+offer an apology or a brief explanation.
+You compel a spirit of Jaggling stature or
+less to accept the necessity of your actions.
+For the next 24 hours, you cannot earn the 
+flaw Spirit Notoriety as a result of your 
+dealings with this spirit. This does not 
+necessarily earn the spirit's cooperation.</td>
+</tr>
+<tr>
+<td><b>Unconquerable Spirit:</b> You can spend a trait of Glory
+to retest a Staredown challenge. You may use this retest
+before or after a Willpower retest, as you desire.</td>
+<td><b>Master of Decorum:</b> Spending a trait of Honor and make
+a sincere apology. For the next five minutes, 
+any Garou or Fera who would otherwise
+be openly hostile in the face of your apology must first
+spend a point of Willpower to do so. Other Garou
+view the use of Honor Renown in this way as suffcient
+reparation for a minor slight. A momentary lapse in judgment must be
+excused but grave insults or physical violence are not overlooked.</td>
+<td><b>Wisdom of the Ancient Ways:</b> Spend a trait of
+Wisdom to retest a rites challenge you conduct yourself,
+or one in which you assist. You can use this retest before
+or after a Willpower retest, as you see fit.</td>
+</tr>
+</table>
+```
+# Harano, Wyrm Taint, Curse Mechanics
+```
+<style>
+table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+}
+th {
+	font-size: 75%;
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 45px;
+}
+th+th {
+	font-size: 75%;
+    width: auto;
+}
+td {
+	border: 1px solid black;
+    border-collapse: collapse;
+    font-size: 75%;
+    width: 45px;
+}
+td+td {
+    font-size: 75%;
+    width: auto;
+}
+</style>
+
+<table style="width:100%">
+  <tr>
+    <th></th>
+    <th>Harano</th>
+    <th>Wyrm Taint</th> 
+    <th>The Curse</th>
+  </tr>
+  <tr>
+    <td><b>Stage 1</b></td>
+    <td>You suffer from all of the
+penalties of the Flaw: Careless.</td>
+    <td>You feel unclean, as though there is something
+wrong with your ﬂesh, and your soul feels heavy and
+listless.</td>
+    <td><b>Introduction:</b> When a human or wolf meets a Garou,
+they immediately feel anxious in her presence. </td>
+  </tr>
+  <tr>
+    <td><b>Stage 2</b></td>
+    <td>When checking for anger frenzy,
+you receive a +2 penalty to your current Rage level,
+as though you have 2 additional points of Rage.</td>
+    <td>You appear pale, ill, and clearly
+uncomfortable in the presence of untainted servants
+of Gaia. You now take twice as long to recover Gnosis as
+you would normally.</td>
+    <td><b>Five Minutes:</b> A human falls back on nervous
+behaviors, such as avoiding eye contact or pulling on her
+hair. Wolves raise their hackles, as they determine the
+new wolf smells different, and begin to circle her.</td>
+  </tr>
+  <tr>
+    <td><b>Stage 3</b></td>
+    <td>When presented with a reminder of one
+of the traumatic experiences that led you to Harano,
+you suffer from the Derangement: Incapacitated:
+Traumatic Event.</td>
+    <td>You gain the derangement Destruction: Call of the Wyrm. Wyrm-affliated creatures sense your potentialand will naturally be friendly to you.</td>
+    <td><b>30 Minutes:</b> Humans and wolves feel a
+crushing sensation in their chests and fnd it hard to
+catch their breath. </td>
+  </tr>
+  <tr>
+    <td><b>Stage 4</b></td>
+    <td>You cannot regain Willpower
+until you have recovered from this stage of Harano.</td>
+    <td>You must be located in a Wyrm affliated zone or in
+the presence of a creature affliated with the Wyrm
+to regain Gnosis. Werewolves without
+Wyrm Taint gain a point of Wyrm Taint if they
+are in your presence for longer than five minutes. You may choose two fomori taint powers.</td>
+    <td><b>60 Minutes:</b> They become actively hostile in their social interactions and verbally antagonistic, especially if the Garou enters
+what they consider to be their personal space.</td>
+  </tr>
+  <tr>
+    <td><b>Stage 5</b></td>
+    <td>You are unable to take any
+action, even feeding yourself, unless forced by another.</td>
+    <td>Your spirit has almost completely
+surrendered to the Wyrm, and now your ﬂesh reﬂects this state. You can
+exchange any tribal merits or gifts with any Black Spiral
+Dancer merit or gift of the same cost or level while you
+remain at the ffth stage of Wyrm Taint.</td>
+    <td><b>90 Minutes:</b> Humans undergo the symptoms of
+Delirium, as all of their senses
+become overwhelmed by intense fear. </td>
+  </tr>
+</table>
+```
+
 # Vampire Common Pools
 ```
 <% var get_skill = function(n) { %>
