@@ -264,7 +264,7 @@
 </tr>
 </table>
 ```
-Bastet Forms Bonuses
+# Bastet Forms Bonuses
 ```
 <% var physical = _.find(character.get("attributes"), "attributes.name", "Physical"); %>
 <% physical = physical ? physical.get("value") : 0 %>
