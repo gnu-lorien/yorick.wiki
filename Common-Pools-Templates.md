@@ -902,6 +902,112 @@
 </table>
 ```
 
+# Rokea Form Bonuses and Initiative Calculation
+```
+<% var physical = _.find(character.get("attributes"), "attributes.name", "Physical"); %>
+<% physical = physical ? physical.get("value") : 0 %>
+<% var mental = _.find(character.get("attributes"), "attributes.name", "Mental"); %>
+<% mental = mental ? mental.get("value") : 0 %>
+<% var social = _.find(character.get("attributes"), "attributes.name", "Social"); %>
+<% social = social ? social.get("value") : 0 %>
+<% var init = physical %>
+<% if (mental > physical) {init = mental} %>
+<% var brawl = _.find(character.get("skills"), "attributes.name", "Brawl"); %>
+<% brawl = brawl ? brawl.get("value") : 0 %>
+<% var bp = _.parseInt(physical) + _.parseInt(brawl) %>
+<% var melee = _.find(character.get("skills"), "attributes.name", "Melee"); %>
+<% melee = melee ? melee.get("value") : 0 %>
+<% var mp = _.parseInt(physical) + _.parseInt(melee) %>
+<% var dodge = _.find(character.get("skills"), "attributes.name", "Dodge"); %>
+<% dodge = dodge ? dodge.get("value") : 0 %>
+<% var dp = _.parseInt(physical) + _.parseInt(dodge) %>
+<% var stealth = _.find(character.get("skills"), "attributes.name", "Stealth"); %>
+<% stealth = stealth ? stealth.get("value") : 0 %>
+<% var sp = _.parseInt(physical) + _.parseInt(stealth) %>
+<% var athletics= _.find(character.get("skills"), "attributes.name", "Athletics"); %>
+<% athletics = athletics ? athletics.get("value") : 0 %>
+<% var ap = _.parseInt(physical) + _.parseInt(athletics) %>
+<% var intimidation= _.find(character.get("skills"), "attributes.name", "Intimidation"); %>
+<% intimidation = intimidation ? intimidation.get("value") : 0 %>
+<% var ip = _.parseInt(social) + _.parseInt(intimidation) %>
+<% var firearms = _.find(character.get("skills"), "attributes.name", "Firearms"); %>
+<% firearms = firearms ? firearms.get("value") : 0 %>
+<% var fp = _.parseInt(physical) + _.parseInt(firearms) %>
+<% var wits_focus = _.find(character.get("focus_mentals"), "attributes.name", "Wits"); %>
+<% if (wits_focus) { %>
+<%   var mental = _.find(character.get("attributes"), "attributes.name", "Mental"); %>
+<%   mental = mental ? mental.get("value") : 0; %>
+<%   var mental_fp = _.parseInt(mental) + _.parseInt(firearms); %>
+<%   if (mental_fp > fp) { %>
+<%     fp = mental_fp; %>
+<%   } %>
+<% } %>
+<table>
+<tr>
+<th>Long Fins</th>
+<th>Round Back</th>
+<th>Standing Jaws</th>
+<th>Fighting Jaws</th>
+<th>Swimming Jaws</th>
+</tr>
+<tr>
+<td>None</td>
+<td>Can use tools and all weapons</td>
+<td>Aggravated damage with teeth and claws</td>
+<td>Aggravated damage with teeth</td>
+<td>Can bite without grappling</td>
+</tr>
+<tr>
+<td>Homid-breed: can decrease Rage</td>
+<td>+2 bonus to Brawl (<%= bp + 2 %>), Melee (<%= mp + 2 %>), and Firearms (<%= fp + 2 %>)</td>
+<td>Can bite without grappling</td>
+<td>Can bite without grappling</td>
+<td>Can track using scent underwater</td>
+</tr>
+<tr>
+<td>Initiative (<%= init %>)</td>
+<td>Stamina focus: 3 additional health levels</td>
+<td>+6 bonus to Brawl (<%= bp + 6 %>)</td>
+<td>+6 bonus to Brawl (<%= bp + 6 %>)</td>
+<td>Swim: can breathe underwater</td>
+</tr>
+<tr>
+<td></td>
+<td>Initiative (<%= init %>)</td>
+<td>+1 aggravated damage on bite attacks</td>
+<td>+2 aggravated damage on bite attacks</td>
+<td>Sending: can communicate to other Rokea up to a mile away while underwater</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Swim: can breathe underwater. Can breathe and function on land.</td>
+<td>Swim: can breathe underwater</td>
+<td>Squamus-breed: can decrease Rage</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Sending: can communicate to other Rokea up to a mile away while underwater</td>
+<td>Sending: can communicate to other Rokea up to a mile away while underwater</td>
+<td>Initiative (<%= init %>)</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Strength focus: Damage on bite attacks rises to +2 points of damage</td>
+<td>Strength focus: Damage on bite attacks rises to +3 points of damage</td>
+<td></td>
+</tr>
+<tr><td></td>
+<td></td>
+<td>Initiative (<%= init %>)</td>
+<td>Initiative (<%= init %>)</td>
+<td></td>
+</tr>
+</table>
+```
+
 # Basic Renown and Staredown Mechanics
 ```
 <style>
