@@ -79,6 +79,8 @@ In order to take a merit with the same name multiple times you have to specializ
 
 In settings where these merits only cost 1 xp, your storytellers may also allow you to simply take them once and then increase the value for each path you're going to add. For the purpose of cost calculations this is identical.
 
+Adding these merits does not automatically add them to your additional in-clans list. At the main page for your character, click on "Extra in clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly going forward when you add them in the Disciplines page for your character.
+
 
 ## I'm having trouble getting Yorick to load, what do I do?  
 
