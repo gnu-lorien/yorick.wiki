@@ -63,7 +63,7 @@ Select "Extra in clan disciplines." Add all of the disciplines for your characte
 
 ## Caitiff and variable in-clan disciplines?
 
-Caitiff have no default in-clan disciplines, so you have to select them. At the main page for your character, click on "Extra in clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly going forward.
+Caitiff have no default in-clan disciplines, so you have to select them. At the main page for your character, click on "Extra in clan disciplines." Add all of the disciplines for your character to this list at rating 1. Now the costs should be calculated correctly when purchasing those disciplines in the Disciplines section of your sheet.
 
 ## Paths of Enlightenment
 
