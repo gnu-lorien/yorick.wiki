@@ -16,6 +16,9 @@
 * [Administrators](#administrators)
 
 # Players
+## How can I add a second Haven?
+Yorick only natively supports one dedicated specialization list; however, you can use Specialize Name to specialize any background. Go into the first haven you buy, in the lower field write in a specialize name, either the name of the haven or just put 1. That makes it unique and you are able to pick haven again, do the same thing for 2.
+
 ## Can you add more validation and rules from the book?
 There are a series of feature requests that I've been labelling "Rules Enforcement." Most of these I'm avoiding implementing because we don't have any sort of license from the copyright holders. I want to avoid as many mechanics as I can while still making the tool useful. In particular, I am avoiding these two things:
 
